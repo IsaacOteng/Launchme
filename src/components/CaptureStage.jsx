@@ -79,7 +79,7 @@ export default function CaptureStage({ imagesRef, frameCount, ready, shouldPlay 
 
       <div className="stage-vignette pointer-events-none absolute inset-0" />
       <div className="stage-grain pointer-events-none absolute inset-0" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black/70 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-linear-to-t from-black/70 to-transparent" />
 
       <StageLines lines={LINES} />
     </div>
