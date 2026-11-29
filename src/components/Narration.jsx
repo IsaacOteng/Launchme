@@ -49,7 +49,7 @@ export default function Narration() {
           <span className="font-mono text-[10px] tracking-[0.24em] text-white/45">01</span>
           <span className="h-px w-12 bg-white/25 sm:w-16" />
           <span className="text-[10px] tracking-[0.28em] text-white/45 uppercase">
-            The beginning
+            The Inception
           </span>
         </div>
 
