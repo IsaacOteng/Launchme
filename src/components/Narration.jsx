@@ -54,7 +54,7 @@ export default function Narration() {
         </div>
 
         <h1 className={HEADLINE_TYPE}>
-          <HeadlineLine>Every moment</HeadlineLine>
+          <HeadlineLine>Every beautiful moment</HeadlineLine>
           <HeadlineLine>starts here.</HeadlineLine>
         </h1>
       </div>
