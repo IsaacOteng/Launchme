@@ -44,7 +44,7 @@ export default function Preloader({ progress, ready }) {
       className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-black"
     >
       <p className="mb-8 text-[10px] tracking-[0.34em] text-white/40 uppercase sm:text-[11px]">
-        Canon · R-Series
+        Canon · R-Series || Snapseek
       </p>
       <div className="h-px w-40 overflow-hidden bg-white/12 sm:w-56">
         <div
