@@ -71,7 +71,7 @@ export default function Narration() {
         </p>
         <span className="mb-4 ml-auto block h-px w-10 bg-white/20" />
         <p className="text-[13px] leading-relaxed text-white/55">
-          Find yourself in thousands of event photographs, in seconds.
+          Find yourself in thousands of event photographs, in microseconds.
         </p>
       </div>
 
